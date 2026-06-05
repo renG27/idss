@@ -1,0 +1,43 @@
+{
+  "scenario_name": "Studio Production - Dynamic",
+  "genre": "crime",
+  "max_ticks": 20,
+  "characters": [
+    {
+      "id": "char_1",
+      "name": "The Assassin",
+      "role": "hunter",
+      "sprite": "\ud83e\udd77",
+      "location": "street_1",
+      "status": "active",
+      "traits": {
+        "aggression": 95,
+        "stealth": 90,
+        "intelligence": 70,
+        "charisma": 10
+      },
+      "goal": {
+        "target": "The Target",
+        "action_type": "negative"
+      }
+    },
+    {
+      "id": "char_2",
+      "name": "The Detective",
+      "role": "investigator",
+      "sprite": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f",
+      "location": "street_1",
+      "status": "active",
+      "traits": {
+        "aggression": 60,
+        "stealth": 40,
+        "intelligence": 95,
+        "charisma": 50
+      },
+      "goal": {
+        "target": "The Assassin",
+        "action_type": "negative"
+      }
+    }
+  ]
+}

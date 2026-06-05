@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lexorift Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="studio-layout">
+        <div id="control-panel">
+            <h2>🎬 Lexorift Studio</h2>
+            
+            <div class="panel-section">
+                <h3>1. Set Design</h3>
+                <button id="btn-generate-map">🎲 Generate New Map</button>
+            </div>
+
+            <div class="panel-section">
+                <h3>2. The Screenwriter</h3>
+                <label>Genre:</label>
+                <select id="input-genre">
+                    <option value="crime">Crime Thriller</option>
+                    <option value="sci-fi">Sci-Fi</option>
+                    <option value="romance">Romance</option>
+                </select>
+                
+                <label>Director's Prompt:</label>
+                <textarea id="input-prompt" rows="4" placeholder="Ketik ceritamu di sini... (Contoh: Ada pembunuh mengincar target, dan polisi sedang patroli)"></textarea>
+                <button id="btn-parse-story" style="background-color: #5a2d82;">📝 Parse Story</button>
+
+                <div id="storyboard-review" style="margin-top: 10px; font-size: 11px; color: #aaa; background: #111; padding: 10px; border-radius: 4px; display: none;">
+                    </div>
+            </div>
+
+            <div class="panel-section">
+                <h3>3. Production</h3>
+                <button id="btn-action" class="btn-primary" disabled>🎥 ACTION! (Run Simulation)</button>
+            </div>
+            
+            <div id="log-console">Awaiting commands...</div>
+        </div>
+
+        <div id="viewport">
+            <div id="game-container">
+                <canvas id="screen" width="800" height="600"></canvas>
+                <div id="dialog-box" class="hidden">
+                    <p id="dialog-text"></p>
+                </div>
+            </div>
+            <div class="playback-controls">
+                <button id="btn-play-recording">▶️ Play Recording</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

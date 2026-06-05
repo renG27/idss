@@ -1,0 +1,176 @@
+[
+  {
+    "tick": 1,
+    "type": "move",
+    "actor": "The Assassin",
+    "location": "street_2",
+    "details": {
+      "from": "street_1"
+    }
+  },
+  {
+    "tick": 1,
+    "type": "encounter",
+    "actor": "The Detective",
+    "location": "street_1",
+    "details": {
+      "target": "The Assassin",
+      "action_type": "negative",
+      "success": true,
+      "dialogue": "[The Detective strikes The Assassin!]"
+    }
+  },
+  {
+    "tick": 3,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "street_2",
+    "details": {
+      "from": "street_1"
+    }
+  },
+  {
+    "tick": 4,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "loc_2",
+    "details": {
+      "from": "street_2"
+    }
+  },
+  {
+    "tick": 5,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "street_2",
+    "details": {
+      "from": "loc_2"
+    }
+  },
+  {
+    "tick": 6,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "loc_2",
+    "details": {
+      "from": "street_2"
+    }
+  },
+  {
+    "tick": 7,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "street_2",
+    "details": {
+      "from": "loc_2"
+    }
+  },
+  {
+    "tick": 8,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "street_1",
+    "details": {
+      "from": "street_2"
+    }
+  },
+  {
+    "tick": 9,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "loc_3",
+    "details": {
+      "from": "street_1"
+    }
+  },
+  {
+    "tick": 10,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "street_1",
+    "details": {
+      "from": "loc_3"
+    }
+  },
+  {
+    "tick": 11,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "loc_1",
+    "details": {
+      "from": "street_1"
+    }
+  },
+  {
+    "tick": 12,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "street_1",
+    "details": {
+      "from": "loc_1"
+    }
+  },
+  {
+    "tick": 14,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "loc_3",
+    "details": {
+      "from": "street_1"
+    }
+  },
+  {
+    "tick": 15,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "street_1",
+    "details": {
+      "from": "loc_3"
+    }
+  },
+  {
+    "tick": 16,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "street_2",
+    "details": {
+      "from": "street_1"
+    }
+  },
+  {
+    "tick": 17,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "street_1",
+    "details": {
+      "from": "street_2"
+    }
+  },
+  {
+    "tick": 18,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "loc_1",
+    "details": {
+      "from": "street_1"
+    }
+  },
+  {
+    "tick": 19,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "street_1",
+    "details": {
+      "from": "loc_1"
+    }
+  },
+  {
+    "tick": 20,
+    "type": "move",
+    "actor": "The Detective",
+    "location": "street_2",
+    "details": {
+      "from": "street_1"
+    }
+  }
+]

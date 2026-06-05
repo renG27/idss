@@ -1,0 +1,55 @@
+{
+  "loc_1": {
+    "type": "park",
+    "name": "Central Park",
+    "emoji": "\ud83c\udf33",
+    "x": 400,
+    "y": 300,
+    "connected_to": [
+      "street_1"
+    ]
+  },
+  "loc_2": {
+    "type": "building",
+    "name": "Headquarters",
+    "emoji": "\ud83c\udfe2",
+    "x": 150,
+    "y": 300,
+    "connected_to": [
+      "street_2"
+    ]
+  },
+  "loc_3": {
+    "type": "building",
+    "name": "Safehouse",
+    "emoji": "\ud83c\udfe0",
+    "x": 650,
+    "y": 300,
+    "connected_to": [
+      "street_1"
+    ]
+  },
+  "street_1": {
+    "type": "road",
+    "name": "Main Blvd",
+    "emoji": "\ud83d\udee3\ufe0f",
+    "x": 400,
+    "y": 150,
+    "connected_to": [
+      "street_2",
+      "loc_1",
+      "loc_3"
+    ]
+  },
+  "street_2": {
+    "type": "road",
+    "name": "Alleyway",
+    "emoji": "\ud83d\udee3\ufe0f",
+    "x": 650,
+    "y": 150,
+    "connected_to": [
+      "street_1",
+      "loc_2"
+    ]
+  }
+}
